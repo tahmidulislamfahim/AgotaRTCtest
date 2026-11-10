@@ -7,6 +7,8 @@ from fastapi.responses import FileResponse
 from app.database import engine, Base
 from app.routers import auth, users, calls, chat, notifications, agora
 
+import utils.transport
+import utils.session
 # Create database tables automatically
 Base.metadata.create_all(bind=engine)
 
